@@ -1,0 +1,29 @@
+/* Using a mixin for the boxes */
+.box-style(@color, @size) {
+    background-color: @color;
+    width: @size * 1px;
+    height: @size * 1px;
+    border: @border-style;
+    border-radius: @border-radius;
+}
+
+.box {
+    margin: 20px;
+    display: inline-block;
+}
+
+.red {
+    .box-style(@red, 100);
+}
+
+.blue {
+    .box-style(@blue, 200);
+}
+
+.green {
+    .box-style(@green, 250);
+}
+
+.purple {
+    .box-style(@purple, 50);
+}
